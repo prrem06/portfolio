@@ -1,9 +1,17 @@
 import { Component } from '@angular/core';
+import { FormsModule } from '@angular/forms';
 
 @Component({
-  imports: [],
   selector: 'app-contact',
-  styleUrl: './contact.sass',
+  standalone: true,
+  imports: [FormsModule],
   templateUrl: './contact.html',
+  styleUrl: './contact.sass'
 })
-export class Contact {}
+export class Contact {
+
+// Contact information  
+email = 'prremsai63@gmail.com';
+linkedin = 'https://www.linkedin.com/in/prrem-sai/';
+github = 'https://github.com/prrem06';
+}

@@ -18,6 +18,7 @@ export class Navbar {
     { label: 'Skills', link: '#skills' },
     { label: 'Experience', link: '#experience' },
     { label: 'Projects', link: '#projects' },
+    { label: 'Education', link: '#education' },
     { label: 'Contact', link: '#contact' }
   ];
 

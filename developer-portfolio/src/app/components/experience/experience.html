@@ -1,1 +1,130 @@
-<p>experience works!</p>
+<section class="experience section" id="experience">
+
+  <div class="container">
+
+    <!-- Section Heading -->
+    <div class="section-heading">
+
+      <span class="section-tag">
+        MY CAREER JOURNEY
+      </span>
+
+      <h2 class="section-title">
+        Professional <span class="gradient-text">Experience</span>
+      </h2>
+
+      <p class="section-subtitle">
+        My professional journey, responsibilities and
+        contributions towards building software solutions.
+      </p>
+
+    </div>
+
+    <!-- Experience Timeline -->
+    <div class="timeline">
+
+      @for (experience of experiences; track experience.designation) {
+
+        <div class="timeline-item">
+
+          <!-- Timeline Indicator -->
+          <div class="timeline-indicator">
+
+            <span
+              class="timeline-dot"
+              [class.active]="experience.current">
+            </span>
+
+          </div>
+
+          <!-- Experience Card -->
+          <div class="experience-card">
+
+            <div class="experience-header">
+
+              <div class="experience-title">
+
+                <span class="job-type">
+                  {{ experience.type }}
+                </span>
+
+                <h3>
+                  {{ experience.designation }}
+                </h3>
+
+                <h4>
+                  {{ experience.company }}
+                </h4>
+
+              </div>
+
+              <div class="experience-duration">
+
+                @if (experience.current) {
+                  <span class="current-badge">
+                    Currently Working
+                  </span>
+                }
+
+                <p>{{ experience.duration }}</p>
+
+              </div>
+
+            </div>
+
+            <!-- Responsibilities -->
+            <div class="responsibilities">
+
+              <h5>Key Responsibilities</h5>
+
+              <ul>
+
+                @for (
+                  responsibility of experience.responsibilities;
+                  track responsibility
+                ) {
+
+                  <li>
+                    <span class="bullet">▹</span>
+                    {{ responsibility }}
+                  </li>
+
+                }
+
+              </ul>
+
+            </div>
+
+            <!-- Technologies -->
+            <div class="experience-technologies">
+
+              <h5>Technologies Used</h5>
+
+              <div class="technology-list">
+
+                @for (
+                  technology of experience.technologies;
+                  track technology
+                ) {
+
+                  <span class="technology-badge">
+                    {{ technology }}
+                  </span>
+
+                }
+
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      }
+
+    </div>
+
+  </div>
+
+</section>

@@ -1,1 +1,134 @@
-<p>about works!</p>
+<section class="about section" id="about">
+
+  <div class="container">
+
+    <!-- Section Heading -->
+    <div class="section-heading">
+
+      <span class="section-tag">GET TO KNOW ME</span>
+
+      <h2 class="section-title">
+        About <span class="gradient-text">Me</span>
+      </h2>
+
+      <p class="section-subtitle">
+        A little about my professional journey,
+        experience and technical expertise.
+      </p>
+
+    </div>
+
+    <!-- About Content -->
+    <div class="about-content">
+
+      <!-- Left Content -->
+      <div class="about-text">
+
+        <span class="about-greeting">
+          WHO I AM
+        </span>
+
+        <h3>
+          Passionate about building
+          <span class="gradient-text">
+            scalable digital solutions.
+          </span>
+        </h3>
+
+        <p>
+          I'm a .NET Full Stack Developer with 4 years of
+          professional experience in designing, developing
+          and maintaining enterprise-level web applications.
+        </p>
+
+        <p>
+          My primary expertise lies in backend development
+          using C#, ASP.NET Core Web API and ADO.Net. I also work with Angular and TypeScript to
+          build responsive and user-friendly applications.
+        </p>
+
+        <p>
+          I have hands-on experience with Microsoft Azure,
+          Azure Functions, SQL Server and Azure DevOps
+          CI/CD pipelines.
+        </p>
+
+        <p>
+          I enjoy solving complex technical problems,
+          collaborating with teams and continuously
+          learning new technologies.
+        </p>
+
+        <!-- Highlights -->
+        <div class="highlights">
+
+          @for (item of highlights; track item.title) {
+
+            <div class="highlight-item">
+
+              <div class="highlight-icon">
+                {{ item.icon }}
+              </div>
+
+              <div class="highlight-content">
+
+                <h4>{{ item.title }}</h4>
+
+                <p>{{ item.description }}</p>
+
+              </div>
+
+            </div>
+
+          }
+
+        </div>
+
+      </div>
+
+      <!-- Right Statistics -->
+      <div class="about-stats">
+
+        <div class="stats-header">
+
+          <span class="stats-indicator"></span>
+
+          <span>MY PROFESSIONAL SNAPSHOT</span>
+
+        </div>
+
+        <div class="stats-grid">
+
+          @for (stat of stats; track stat.label) {
+
+            <div class="stat-card">
+
+              <h3>{{ stat.value }}</h3>
+
+              <h4>{{ stat.label }}</h4>
+
+              <p>{{ stat.description }}</p>
+
+            </div>
+
+          }
+
+        </div>
+
+        <div class="stats-footer">
+
+          <span>💡</span>
+
+          <p>
+            Turning ideas into reliable software solutions.
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>

@@ -10,7 +10,7 @@ import { Component } from '@angular/core';
 
 export class Home {
 
-  name = 'Your Name';
+  name = 'Prrem Sai J';
 
   designation = '.NET Full Stack Developer';
 

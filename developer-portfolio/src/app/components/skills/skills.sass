@@ -1,0 +1,75 @@
+.skills
+  background: var(--background-secondary)
+
+.skills-grid
+  display: grid
+  grid-template-columns: repeat(2, 1fr)
+  gap: 25px
+
+.skill-card
+  padding: 30px
+  background: var(--surface)
+  border: 1px solid var(--border)
+  border-radius: 14px
+  transition: var(--transition)
+
+  &:hover
+    transform: translateY(-5px)
+    border-color: var(--primary)
+
+.skill-header
+  display: flex
+  align-items: center
+  gap: 15px
+  margin-bottom: 25px
+
+.skill-icon
+  min-width: 48px
+  height: 48px
+  display: grid
+  place-items: center
+  background: rgba(139, 92, 246, 0.12)
+  border-radius: 10px
+  font-size: 22px
+
+.skill-heading
+  h3
+    font-size: 16px
+    font-weight: 600
+    margin-bottom: 5px
+
+  p
+    font-size: 11px
+    color: var(--text-secondary)
+
+.skill-list
+  display: flex
+  flex-wrap: wrap
+  gap: 10px
+
+.skill-badge
+  padding: 9px 13px
+  border-radius: 6px
+  background: var(--surface-light)
+  border: 1px solid var(--border)
+  color: var(--text-secondary)
+  font-size: 12px
+  transition: var(--transition)
+
+  &:hover
+    color: var(--text-primary)
+    border-color: var(--primary)
+    background: rgba(139, 92, 246, 0.12)
+
+@media (max-width: 768px)
+
+  .skills-grid
+    grid-template-columns: 1fr
+
+@media (max-width: 480px)
+
+  .skill-card
+    padding: 22px
+
+  .skill-heading h3
+    font-size: 14px

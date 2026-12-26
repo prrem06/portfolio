@@ -1,0 +1,77 @@
+<section class="education section" id="education">
+
+  <div class="container">
+
+    <div class="section-heading">
+
+      <span class="section-tag">ACADEMIC BACKGROUND</span>
+
+      <h2 class="section-title">
+        My <span class="gradient-text">Education</span>
+      </h2>
+
+      <p class="section-subtitle">
+        My academic journey and educational qualifications.
+      </p>
+
+    </div>
+
+    <div class="education-grid">
+
+      @for (education of educationDetails; track education.degree) {
+
+        <div class="education-card">
+
+          <div class="education-header">
+
+            <div class="education-icon">
+              {{ education.icon }}
+            </div>
+
+            <span class="education-level">
+              {{ education.level }}
+            </span>
+
+          </div>
+
+          <div class="education-content">
+
+            <h3>{{ education.degree }}</h3>
+
+            @if (education.specialization) {
+              <h4>{{ education.specialization }}</h4>
+            }
+
+            <p class="institution">
+              {{ education.institution }}
+            </p>
+
+            @if (education.department) {
+              <p class="department">
+                {{ education.department }}
+              </p>
+            }
+
+          </div>
+          <p class="education-year">{{ education.year }}</p>
+          <div class="education-footer">
+
+            <div class="percentage">
+
+              <span>Academic Performance</span>
+
+              <strong>{{ education.percentage }}</strong>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      }
+
+    </div>
+
+  </div>
+
+</section>

@@ -1,1 +1,65 @@
-<p>skills works!</p>
+<section class="skills section" id="skills">
+
+  <div class="container">
+
+    <!-- Section Heading -->
+    <div class="section-heading">
+
+      <span class="section-tag">MY EXPERTISE</span>
+
+      <h2 class="section-title">
+        Technical <span class="gradient-text">Skills</span>
+      </h2>
+
+      <p class="section-subtitle">
+        Technologies and tools I use to develop,
+        maintain and deploy modern applications.
+      </p>
+
+    </div>
+
+    <!-- Skills Grid -->
+    <div class="skills-grid">
+
+      @for (category of skillCategories; track category.title) {
+
+        <div class="skill-card">
+
+          <div class="skill-header">
+
+            <div class="skill-icon">
+              {{ category.icon }}
+            </div>
+
+            <div class="skill-heading">
+
+              <h3>{{ category.title }}</h3>
+
+              <p>{{ category.subtitle }}</p>
+
+            </div>
+
+          </div>
+
+          <!-- Skill Badges -->
+          <div class="skill-list">
+
+            @for (skill of category.skills; track skill) {
+
+              <span class="skill-badge">
+                {{ skill }}
+              </span>
+
+            }
+
+          </div>
+
+        </div>
+
+      }
+
+    </div>
+
+  </div>
+
+</section>

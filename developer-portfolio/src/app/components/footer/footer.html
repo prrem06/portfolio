@@ -1,0 +1,68 @@
+<footer class="footer">
+
+  <div class="container">
+
+    <div class="footer-content">
+
+      <div class="footer-brand">
+
+        <a href="#home" class="logo">
+          <span>&lt;</span> PrremSai <span>/&gt;</span>
+        </a>
+
+        <p>
+          Building scalable solutions,
+          one line of code at a time.
+        </p>
+
+      </div>
+
+      <div class="footer-navigation">
+
+        <h4>Quick Links</h4>
+
+        <div class="footer-links">
+
+          @for (item of navigationLinks; track item.label) {
+
+            <a [href]="item.link">
+              {{ item.label }}
+            </a>
+
+          }
+
+        </div>
+
+      </div>
+
+      <div class="footer-social">
+
+        <h4>Connect With Me</h4>
+
+        <a href="{{ github }}" target="_blank" rel="noopener noreferrer">
+          GitHub ↗
+        </a>
+
+        <a href="{{ linkedin }}" target="_blank" rel="noopener noreferrer">
+          LinkedIn ↗
+        </a>
+
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+
+      <p>
+        © {{ currentYear }} DevSai. All rights reserved.
+      </p>
+
+      <a href="#home">
+        Back to Top ↑
+      </a>
+
+    </div>
+
+  </div>
+
+</footer>
