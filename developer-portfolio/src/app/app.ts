@@ -24,7 +24,7 @@ import { Education } from './components/education/education';
     Contact,
     Footer,
     Education
-  ],
+],
   styleUrl: './app.sass',
   templateUrl: './app.html',
 })
