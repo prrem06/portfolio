@@ -3,26 +3,42 @@
   <div class="container nav-container">
 
     <!-- Logo -->
-    <a href="#home" class="logo" (click)="closeMenu()">
+    <a
+      href="#home"
+      class="logo"
+      (click)="closeMenu()">
+
       <span class="logo-bracket">&lt;</span>
       PrremSai
       <span class="logo-bracket">/&gt;</span>
+
     </a>
 
     <!-- Desktop Navigation -->
     <div class="nav-links">
 
-      @for (item of menuItems; track item.label) {
-        <a [href]="item.link">
-          {{ item.label }}
-        </a>
-      }
+  @for (item of menuItems; track item.label) {
 
-    </div>
+    <a
+      [href]="item.link"
+      [class.active]="activeSection === item.link.substring(1)"
+      (click)="navigateTo(item.link)">
 
+      {{ item.label }}
+
+    </a>
+
+  }
+
+</div>
     <!-- Contact Button -->
-    <a href="#contact" class="contact-btn">
+    <a
+      href="#contact"
+      class="contact-btn"
+      (click)="closeMenu()">
+
       Let's Talk <span>↗</span>
+
     </a>
 
     <!-- Mobile Menu Button -->
@@ -31,7 +47,8 @@
       type="button"
       (click)="toggleMenu()"
       [attr.aria-expanded]="isMenuOpen"
-      aria-label="Toggle navigation menu">
+      aria-controls="mobile-navigation"
+      [attr.aria-label]="isMenuOpen ? 'Close navigation menu' : 'Open navigation menu'">
 
       {{ isMenuOpen ? '✕' : '☰' }}
 
@@ -42,20 +59,23 @@
   <!-- Mobile Navigation -->
   @if (isMenuOpen) {
 
-    <div class="mobile-nav">
+  <div class="mobile-nav">
 
-      @for (item of menuItems; track item.label) {
-        <a
-          [href]="item.link"
-          (click)="closeMenu()">
+    @for (item of menuItems; track item.label) {
 
-          {{ item.label }}
+      <a
+        [href]="item.link"
+        [class.active]="activeSection === item.link.substring(1)"
+        (click)="navigateTo(item.link)">
 
-        </a>
-      }
+        {{ item.label }}
 
-    </div>
+      </a>
 
-  }
+    }
+
+  </div>
+
+}
 
 </nav>

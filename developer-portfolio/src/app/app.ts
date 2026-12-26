@@ -9,6 +9,7 @@ import {Experience} from './components/experience/experience';
 import { Contact } from './components/contact/contact';
 import { Footer } from './components/footer/footer';
 import { Education } from './components/education/education';
+import { ScrollRevealDirective } from './shared/directives/scroll-reveal';
 
 @Component({
   selector: 'app-root',
@@ -23,7 +24,8 @@ import { Education } from './components/education/education';
     Experience,
     Contact,
     Footer,
-    Education
+    Education,
+    ScrollRevealDirective
 ],
   styleUrl: './app.sass',
   templateUrl: './app.html',

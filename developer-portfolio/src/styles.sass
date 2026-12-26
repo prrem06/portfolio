@@ -1,52 +1,38 @@
-
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap')
 
-
-
 :root
-  /* Background Colors */
   --background: #08090d
   --background-secondary: #0c0e14
   --surface: #111319
   --surface-light: #191c25
 
-  /* Theme Colors */
   --primary: #8b5cf6
   --primary-light: #a78bfa
   --secondary: #6366f1
 
-  /* Text Colors */
   --text-primary: #f8fafc
   --text-secondary: #94a3b8
   --text-muted: #64748b
 
-  /* Border */
   --border: rgba(255, 255, 255, 0.08)
 
-  /* Status */
   --success: #22c55e
   --error: #ef4444
 
-  /* Layout */
   --container-width: 1150px
   --section-padding: 100px
 
-  /* Effects */
   --transition: all 0.3s ease
   --card-radius: 14px
-
-
 
 *
   margin: 0
   padding: 0
   box-sizing: border-box
 
-
 html
   scroll-behavior: smooth
   scroll-padding-top: 90px
-
 
 body
   font-family: 'Inter', sans-serif
@@ -54,46 +40,39 @@ body
   color: var(--text-primary)
   line-height: 1.6
   overflow-x: hidden
-
+  min-height: 100vh
   -webkit-font-smoothing: antialiased
-
-
 
 a
   text-decoration: none
   color: inherit
-
 
 button
   font-family: inherit
   cursor: pointer
   border: none
 
-
 img
   max-width: 100%
   display: block
 
-
 ul
   list-style: none
 
-
-
+::selection
+  background: var(--primary)
+  color: white
 
 .container
-  width: min(1150px, 90%)
+  width: min(var(--container-width), 90%)
   margin: 0 auto
-
 
 .section
   padding: var(--section-padding) 0
 
-
 .section-heading
   text-align: center
   margin-bottom: 60px
-
 
 .section-tag
   color: var(--primary)
@@ -101,13 +80,11 @@ ul
   letter-spacing: 3px
   font-weight: 600
 
-
 .section-title
-  font-size: 38px
+  font-size: clamp(27px, 4vw, 38px)
   font-weight: 700
   margin-top: 15px
   margin-bottom: 15px
-
 
 .section-subtitle
   color: var(--text-secondary)
@@ -116,19 +93,14 @@ ul
   max-width: 600px
   margin: 0 auto
 
-
-
 .gradient-text
   background: linear-gradient(90deg, #a78bfa, #6366f1)
   background-clip: text
   -webkit-background-clip: text
   color: transparent
 
-
 .text-muted
   color: var(--text-secondary)
-
-
 
 .primary-btn
   display: inline-flex
@@ -146,7 +118,7 @@ ul
   &:hover
     background: var(--secondary)
     transform: translateY(-3px)
-
+    box-shadow: 0 8px 25px rgba(139, 92, 246, 0.25)
 
 .secondary-btn
   display: inline-flex
@@ -162,18 +134,18 @@ ul
 
   &:hover
     border-color: var(--primary)
+    color: var(--primary-light)
     transform: translateY(-3px)
 
-
-
+:focus-visible
+  outline: 2px solid var(--primary-light)
+  outline-offset: 4px
 
 ::-webkit-scrollbar
   width: 7px
 
-
 ::-webkit-scrollbar-track
   background: var(--background)
-
 
 ::-webkit-scrollbar-thumb
   background: var(--surface-light)
@@ -183,31 +155,46 @@ ul
     background: var(--primary)
 
 
+// Scroll reveal animation
+
+.reveal
+  opacity: 0
+  transform: translateY(35px)
+  transition: opacity 0.7s ease, transform 0.7s ease
+
+.reveal.visible
+  opacity: 1
+  transform: translateY(0)
 
 
-::selection
-  background: var(--primary)
-  color: white
-
-
-
+// Responsive styles
 
 @media (max-width: 768px)
-
   :root
-    --section-padding: 70px
-
-  .section-title
-    font-size: 30px
-
-  .section-heading
-    margin-bottom: 40px
-
-
-@media (max-width: 480px)
+    --section-padding: 75px
 
   .container
     width: 92%
 
-  .section-title
-    font-size: 27px
+  .section-heading
+    margin-bottom: 40px
+
+@media (max-width: 480px)
+  :root
+    --section-padding: 60px
+
+  .section-subtitle
+    font-size: 13px
+
+
+// Accessibility
+
+@media (prefers-reduced-motion: reduce)
+  html
+    scroll-behavior: auto
+
+  *,
+  *::before,
+  *::after
+    animation-duration: 0.01ms !important
+    transition-duration: 0.01ms !important
