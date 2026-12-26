@@ -1,0 +1,61 @@
+<nav class="navbar">
+
+  <div class="container nav-container">
+
+    <!-- Logo -->
+    <a href="#home" class="logo" (click)="closeMenu()">
+      <span class="logo-bracket">&lt;</span>
+      DevSai
+      <span class="logo-bracket">/&gt;</span>
+    </a>
+
+    <!-- Desktop Navigation -->
+    <div class="nav-links">
+
+      @for (item of menuItems; track item.label) {
+        <a [href]="item.link">
+          {{ item.label }}
+        </a>
+      }
+
+    </div>
+
+    <!-- Contact Button -->
+    <a href="#contact" class="contact-btn">
+      Let's Talk <span>↗</span>
+    </a>
+
+    <!-- Mobile Menu Button -->
+    <button
+      class="menu-toggle"
+      type="button"
+      (click)="toggleMenu()"
+      [attr.aria-expanded]="isMenuOpen"
+      aria-label="Toggle navigation menu">
+
+      {{ isMenuOpen ? '✕' : '☰' }}
+
+    </button>
+
+  </div>
+
+  <!-- Mobile Navigation -->
+  @if (isMenuOpen) {
+
+    <div class="mobile-nav">
+
+      @for (item of menuItems; track item.label) {
+        <a
+          [href]="item.link"
+          (click)="closeMenu()">
+
+          {{ item.label }}
+
+        </a>
+      }
+
+    </div>
+
+  }
+
+</nav>

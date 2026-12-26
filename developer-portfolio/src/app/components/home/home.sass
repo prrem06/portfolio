@@ -1,0 +1,183 @@
+.hero
+  min-height: 100vh
+  display: flex
+  align-items: center
+  position: relative
+  overflow: hidden
+  padding-top: 75px
+
+.hero-glow
+  position: absolute
+  width: 500px
+  height: 500px
+  background: var(--primary)
+  filter: blur(180px)
+  opacity: 0.12
+  right: 5%
+  top: 20%
+  pointer-events: none
+
+.hero-container
+  display: grid
+  grid-template-columns: 1.2fr 0.8fr
+  align-items: center
+  gap: 60px
+  position: relative
+  z-index: 1
+
+.availability
+  display: inline-flex
+  align-items: center
+  gap: 10px
+  padding: 9px 14px
+  border: 1px solid var(--border)
+  border-radius: 30px
+  font-size: 12px
+  color: var(--text-secondary)
+  margin-bottom: 30px
+
+.status-dot
+  width: 8px
+  height: 8px
+  border-radius: 50%
+  background: var(--success)
+  display: inline-block
+
+.greeting
+  font-size: 14px
+  letter-spacing: 4px
+  color: var(--primary)
+  margin-bottom: 15px
+
+.hero-content
+
+  h1
+    font-size: clamp(38px, 5vw, 65px)
+    line-height: 1.2
+    font-weight: 800
+    letter-spacing: -2px
+
+.hero-description
+  max-width: 530px
+  color: var(--text-secondary)
+  font-size: 15px
+  line-height: 1.9
+  margin-top: 25px
+
+.hero-buttons
+  display: flex
+  gap: 15px
+  margin-top: 35px
+
+.social-links
+  display: flex
+  gap: 25px
+  margin-top: 40px
+
+  a
+    color: var(--text-secondary)
+    font-size: 13px
+    transition: var(--transition)
+
+    &:hover
+      color: var(--primary)
+
+.hero-visual
+  width: 100%
+
+.code-card
+  background: var(--surface)
+  border: 1px solid var(--border)
+  border-radius: 15px
+  overflow: hidden
+  box-shadow: 0 25px 80px rgba(0, 0, 0, 0.4)
+  transform: rotate(2deg)
+  transition: var(--transition)
+
+  &:hover
+    transform: rotate(0deg) translateY(-5px)
+
+.code-header
+  height: 50px
+  background: var(--surface-light)
+  display: flex
+  align-items: center
+  padding: 0 18px
+  gap: 15px
+
+  p
+    color: var(--text-secondary)
+    font-size: 12px
+
+.window-controls
+  display: flex
+  gap: 7px
+
+  span
+    width: 10px
+    height: 10px
+    border-radius: 50%
+
+  .red
+    background: #ef4444
+
+  .yellow
+    background: #eab308
+
+  .green
+    background: #22c55e
+
+.code-content
+  padding: 35px 25px
+  font-family: monospace
+  font-size: 13px
+  line-height: 2.5
+  color: #e2e8f0
+
+  p
+    white-space: nowrap
+
+  .indent
+    padding-left: 20px
+
+  .purple
+    color: #c084fc
+
+  .blue
+    color: #60a5fa
+
+  .string
+    color: #86efac
+
+.code-footer
+  padding: 15px 20px
+  border-top: 1px solid var(--border)
+  font-size: 11px
+  color: var(--text-secondary)
+
+  .status-dot
+    margin-right: 8px
+
+@media (max-width: 900px)
+
+  .hero-container
+    grid-template-columns: 1fr
+    padding-top: 60px
+    padding-bottom: 60px
+
+  .hero-visual
+    max-width: 550px
+    margin: 0 auto
+
+@media (max-width: 500px)
+
+  .hero-content h1
+    font-size: 36px
+
+  .hero-buttons
+    flex-direction: column
+    align-items: flex-start
+
+  .code-content
+    padding: 25px 15px
+    font-size: 10px

@@ -1,0 +1,92 @@
+.navbar
+  position: fixed
+  top: 0
+  left: 0
+  width: 100%
+  z-index: 1000
+  background: rgba(8, 9, 13, 0.88)
+  backdrop-filter: blur(15px)
+  border-bottom: 1px solid var(--border)
+
+.nav-container
+  height: 75px
+  display: flex
+  align-items: center
+  justify-content: space-between
+
+.logo
+  font-size: 23px
+  font-weight: 800
+  letter-spacing: -1px
+
+.logo-bracket
+  color: var(--primary)
+
+.nav-links
+  display: flex
+  align-items: center
+  gap: 28px
+
+  a
+    font-size: 13px
+    color: var(--text-secondary)
+    transition: var(--transition)
+
+    &:hover
+      color: var(--primary)
+
+.contact-btn
+  background: var(--primary)
+  padding: 11px 18px
+  border-radius: 7px
+  font-size: 13px
+  font-weight: 600
+  transition: var(--transition)
+
+  &:hover
+    background: var(--secondary)
+    transform: translateY(-2px)
+
+.menu-toggle
+  display: none
+  background: transparent
+  color: var(--text-primary)
+  font-size: 25px
+
+.mobile-nav
+  display: none
+
+@media (max-width: 900px)
+
+  .nav-links
+    gap: 15px
+
+  .nav-links a
+    font-size: 12px
+
+@media (max-width: 768px)
+
+  .nav-links
+    display: none
+
+  .contact-btn
+    display: none
+
+  .menu-toggle
+    display: block
+
+  .mobile-nav
+    display: flex
+    flex-direction: column
+    padding: 15px 5% 25px
+    gap: 20px
+    background: var(--surface)
+    border-top: 1px solid var(--border)
+
+    a
+      color: var(--text-secondary)
+      font-size: 14px
+      padding: 5px 0
+
+      &:hover
+        color: var(--primary)

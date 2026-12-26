@@ -1,0 +1,139 @@
+<section class="hero" id="home">
+
+  <div class="hero-glow"></div>
+
+  <div class="container hero-container">
+
+    <!-- Hero Content -->
+    <div class="hero-content">
+
+      <div class="availability">
+
+        <span class="status-dot"></span>
+
+        Open to exciting opportunities
+
+      </div>
+
+      <p class="greeting">
+        HELLO, I'M
+      </p>
+
+      <h1>
+
+        {{ name }}
+
+        <br />
+
+        <span class="gradient-text">
+          {{ designation }}
+        </span>
+
+      </h1>
+
+      <p class="hero-description">
+        {{ description }}
+      </p>
+
+      <!-- Action Buttons -->
+      <div class="hero-buttons">
+
+        <a href="#projects" class="primary-btn">
+          Explore My Work <span>↗</span>
+        </a>
+
+        <a href="#contact" class="secondary-btn">
+          Get In Touch
+        </a>
+
+      </div>
+
+      <!-- Social Links -->
+      <div class="social-links">
+
+        @for (social of socialLinks; track social.name) {
+
+          <a
+            [href]="social.url"
+            target="_blank"
+            rel="noopener noreferrer">
+
+            {{ social.name }} {{ social.icon }}
+
+          </a>
+
+        }
+
+      </div>
+
+    </div>
+
+    <!-- Developer Code Card -->
+    <div class="hero-visual">
+
+      <div class="code-card">
+
+        <div class="code-header">
+
+          <div class="window-controls">
+            <span class="red"></span>
+            <span class="yellow"></span>
+            <span class="green"></span>
+          </div>
+
+          <p>developer.cs</p>
+
+        </div>
+
+        <div class="code-content">
+
+          <p>
+            <span class="purple">public class</span>
+            Developer
+          </p>
+
+
+          <p class="indent">
+            <span class="blue">public string</span> Name =
+            <span class="string">"Full Stack Developer"</span>;
+          </p>
+
+          <p class="indent">
+            <span class="blue">public string</span> Backend =
+            <span class="string">".NET Core"</span>;
+          </p>
+
+          <p class="indent">
+            <span class="blue">public string</span> Frontend =
+            <span class="string">"Angular"</span>;
+          </p>
+
+          <p class="indent">
+            <span class="blue">public string</span> Database =
+            <span class="string">"SQL Server"</span>;
+          </p>
+
+          <p class="indent">
+            <span class="blue">public string</span> Cloud =
+            <span class="string">"Azure"</span>;
+          </p>
+
+
+        </div>
+
+        <div class="code-footer">
+
+          <span class="status-dot"></span>
+
+          Always learning. Always building.
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  
+</section>
